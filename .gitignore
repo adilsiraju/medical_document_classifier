@@ -1,0 +1,43 @@
+# Model files (too large for git)
+medical_classifier_model/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Training results and checkpoints
+results/
+checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Environment variables
+.env
+.venv
+env/
+venv/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Hugging Face cache
+.cache/
+transformers_cache/
+
+# Large datasets (if downloaded locally)
+data/
+datasets/
